@@ -361,7 +361,7 @@ api_tokens = token.APITokenSource(
     key=api_key,  # its own key - never one of the client tokens
     claims=token.APIClaims(audience="centrifugo-api", scope=["centrifugo:api"]),
 )
-client = cent.Client("https://centrifugo.example.com/api", bearer_token_func=api_token_source.token)
+client = cent.Client("https://centrifugo.example.com/api", bearer_token_func=api_tokens.token)
 ```
 
 Centrifugo PRO accepts a token signed with any key of `http_api.jwks.endpoint`,
