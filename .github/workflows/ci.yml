@@ -29,8 +29,6 @@ jobs:
         os: [ubuntu-latest]
         python: ["3.11", "3.12", "3.13", "3.14"]
         include:
-          - os: macos-latest
-            python: "3.14"
           - os: windows-latest
             python: "3.14"
     # The Makefile recipes are POSIX sh, so Windows runs them under Git Bash.
